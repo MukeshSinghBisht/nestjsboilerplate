@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.env
+*.js.map
+tools/
+logs/
+coverage/
+
+# Accidental `tsc` output next to TypeScript e2e sources — keep `test/` TS-only in git.
+test/**/*.js
